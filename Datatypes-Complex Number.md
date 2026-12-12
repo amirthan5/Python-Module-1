@@ -23,7 +23,7 @@ print(x.imag)
 ```
 
 ## Output
-<img src="Question_4_Output.png">
+<img width="1384" height="205" alt="Screenshot 2026-12-11 201121" src="https://github.com/user-attachments/assets/a5b448c0-4128-4260-ba92-f4196b69f5fb" />
 
 ## Result
 A Python program is written which reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
