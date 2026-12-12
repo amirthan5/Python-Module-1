@@ -17,7 +17,7 @@ print(char2)
 ```
 
 ## Output
-<img src="Question_3_Output.png">
+<img width="1388" height="144" alt="Screenshot 2026-12-11 200722" src="https://github.com/user-attachments/assets/7a455913-2737-4315-9bff-76525ce29847" />
 
 ## Result
 A Python program is written which prints the characters `'T'` and `'a'` using character literals.
