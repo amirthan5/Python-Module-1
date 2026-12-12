@@ -10,6 +10,12 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
+```
+men_stepped_on_the_moon=input()
+print(men_stepped_on_the_moon)
+```
+
 ## Output
 
 ## Result
+A Python program is written to read a string from the user and then print it.
