@@ -19,4 +19,4 @@ print(men_stepped_on_the_moon)
 <img width="1390" height="176" alt="Screenshot 2026-12-11 201513" src="https://github.com/user-attachments/assets/60f86f6e-cd5a-46f4-b8c6-ee588c274ba8" />
 
 ## Result
-A Python program is written to read a string from the user and then print it.
+A Python program to read a string from the user and then print it is written successfully.
