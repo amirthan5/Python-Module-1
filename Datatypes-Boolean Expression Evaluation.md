@@ -28,7 +28,7 @@ print(f"d: {d}")
 ```
 
 ## Output
-<img src="Question_2_Output.png">
+<img width="1374" height="276" alt="Screenshot 2026-12-11 200119" src="https://github.com/user-attachments/assets/d3c60cbb-e49e-45ec-88cb-8848dca389c2" />
 
 ## Result
 A Python program is written which evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
